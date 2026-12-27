@@ -1,22 +1,22 @@
 class Pockettsql < Formula
   desc "Lightweight T-SQL server backed by SQLite"
   homepage "https://pockettsql.com/"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.0/pockettsql-macos-aarch64.tar.gz"
-    sha256 "737458c48f27c9455ed2e435eebdf98a6f3ae8c49908a9df7f30b43686d223c3"
+    url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.1/pockettsql-macos-aarch64.tar.gz"
+    sha256 "511826bd90034fe89ca08cd8e1416a08d3d591269d8fb4222048a8076db62ffa"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.0/pockettsql-linux-aarch64.tar.gz"
-      sha256 "39b62411e70eb00c3d4ea1e8500e3aaae9f070597938bffdcb9f3b49c8a5004a"
+      url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.1/pockettsql-linux-aarch64.tar.gz"
+      sha256 "c65b041835b7487bbe13972707c5583142ffacf4024c0f9f579176ff9e69b284"
     else
-      url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.0/pockettsql-linux-x86_64.tar.gz"
-      sha256 "c83b538e9169390dd0f3837e4086a454cb7fdc0c51c852781b9d009718980d84"
+      url "https://github.com/Pouchware/pockettsql/releases/download/v0.1.1/pockettsql-linux-x86_64.tar.gz"
+      sha256 "f74c6c20e7a3bcb575818f9c5bf472ddabefc2546d727e57b1f739ccb24a48e7"
     end
   end
 
